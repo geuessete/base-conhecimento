@@ -1,0 +1,604 @@
+[
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset tipado estaticamente do JavaScript que compila para JavaScript puro, melhorando a escalabilidade e a manutenção do código.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "tipagem estática"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Uma linguagem de programação que foca em segurança (especialmente concorrência) e performance, sem a necessidade de um coletor de lixo.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "performance",
+      "sistemas",
+      "webassembly"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Uma linguagem de programação desenvolvida pelo Google, otimizada para a construção de sistemas de rede e serviços de nuvem eficientes e concorrentes.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "nuvem"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Uma linguagem de programação moderna e pragmática que roda na Java Virtual Machine (JVM), sendo totalmente interoperável com Java e amplamente usada em desenvolvimento Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "backend",
+      "jvm"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Uma linguagem de programação desenvolvida pela Apple para iOS, macOS, watchOS e tvOS, focada em segurança, velocidade e expressividade.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "ios"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca declarativa e eficiente para construir interfaces de usuário, mantida pelo Facebook (Meta).",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "interface de usuário",
+      "web"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Um framework progressivo para a construção de interfaces de usuário, conhecido por sua facilidade de integração e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "interface de usuário"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Um framework de desenvolvimento de aplicações front-end completo e baseado em TypeScript, mantido pelo Google.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "typescript",
+      "spa"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de tempo de execução (runtime) que permite executar código JavaScript fora do navegador, comumente usado para construir servidores backend escaláveis.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "javascript",
+      "assíncrono"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Um framework React full-stack que permite renderização do lado do servidor (SSR), geração de sites estáticos (SSG) e outras otimizações de performance.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "fullstack",
+      "react",
+      "ssr",
+      "web"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Um framework para simplificar a criação e configuração de aplicações baseadas em Spring, minimizando a necessidade de configuração boilerplate.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "jvm",
+      "microsserviços"
+    ]
+  },
+  {
+    "nome": "Django",
+    "descricao": "Um framework web de alto nível que incentiva o desenvolvimento rápido e um design limpo e pragmático.",
+    "data_criacao": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "orm",
+      "web"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Uma plataforma para desenvolver, enviar e executar aplicações dentro de contêineres leves e portáteis, garantindo consistência entre ambientes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containerização",
+      "devops",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Um sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "nuvem",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Uma ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura usando arquivos de configuração declarativos.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "nuvem",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Um serviço de computação serverless que permite executar código sem provisionar ou gerenciar servidores, reagindo a eventos.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "nuvem",
+      "backend",
+      "aws"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Um poderoso sistema de banco de dados relacional de código aberto, conhecido por sua robustez, extensibilidade e conformidade com padrões SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "código aberto"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Um banco de dados NoSQL baseado em documentos que oferece alta disponibilidade, escalabilidade e flexibilidade de esquema.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Um armazenamento de estrutura de dados em memória, de código aberto, usado como cache, banco de dados e message broker.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "in-memory",
+      "estrutura de dados"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Uma plataforma de streaming de eventos distribuída, utilizada para construir pipelines de dados em tempo real e aplicações de streaming.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensagem",
+      "dados",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Uma linguagem de consulta para APIs desenvolvida pelo Facebook (Meta), permitindo que os clientes solicitem exatamente os dados de que precisam.",
+    "data_criacao": "2012",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "linguagem de consulta",
+      "backend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Um sistema de controle de versão distribuído amplamente utilizado para rastrear mudanças no código-fonte durante o desenvolvimento de software.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "colaboração",
+      "desenvolvimento"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Um sistema de monitoramento e alerta de código aberto projetado para ambientes dinâmicos de microsserviços e contêineres.",
+    "data_criacao": "2012",
+    "link": "https://prometheus.io/",
+    "tags": [
+      "monitoramento",
+      "observabilidade",
+      "devops",
+      "métricas"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um compilador que converte componentes declarativos em código Vanilla JS eficiente, eliminando a necessidade de um DOM virtual em tempo de execução.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "performance"
+    ]
+  },
+  {
+    "nome": "WebAssembly (Wasm)",
+    "descricao": "Um formato de instrução binária de baixo nível para uma máquina virtual baseada em pilha, projetado para ser uma meta de compilação portátil para linguagens de alto nível na web.",
+    "data_criacao": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "web",
+      "performance",
+      "formato binário",
+      "linguagem de baixo nível",
+      "padrão"
+    ]
+  },
+  {
+    "nome": "Elixir",
+    "descricao": "Linguagem de programação funcional, dinâmica e concorrente que roda na máquina virtual Erlang (BEAM), focada em construir aplicações escaláveis e tolerantes a falhas.",
+    "data_criacao": "2011",
+    "link": "https://elixir-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "funcional",
+      "concorrência",
+      "backend",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Phoenix Framework",
+    "descricao": "Framework web de alta produtividade escrito em Elixir, conhecido por sua performance e capacidade de lidar com milhões de conexões simultâneas usando o modelo de ator (Actors).",
+    "data_criacao": "2014",
+    "link": "https://www.phoenixframework.org/",
+    "tags": [
+      "framework web",
+      "elixir",
+      "tempo real",
+      "backend"
+    ]
+  },
+  {
+    "nome": "C#",
+    "descricao": "Linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft como parte da iniciativa .NET, amplamente usada para aplicações empresariais e desenvolvimento de jogos (Unity).",
+    "data_criacao": "2000",
+    "link": "https://docs.microsoft.com/en-us/dotnet/csharp/",
+    "tags": [
+      "linguagem de programação",
+      "microsoft",
+      "orientada a objetos",
+      ".net"
+    ]
+  },
+  {
+    "nome": ".NET",
+    "descricao": "Framework de desenvolvimento multiplataforma e open source mantido pela Microsoft, usado para construir aplicações backend, web, desktop e mobile com C#.",
+    "data_criacao": "2002",
+    "link": "https://dotnet.microsoft.com/",
+    "tags": [
+      "framework",
+      "microsoft",
+      "backend",
+      "multiplataforma"
+    ]
+  },
+  {
+    "nome": "Laravel",
+    "descricao": "Framework PHP de código aberto conhecido por sua sintaxe elegante e foco na produtividade do desenvolvedor, amplamente utilizado para construir aplicações web complexas e APIs RESTful.",
+    "data_criacao": "2011",
+    "link": "https://laravel.com/",
+    "tags": [
+      "framework web",
+      "php",
+      "backend",
+      "produtividade"
+    ]
+  },
+  {
+    "nome": "Symfony",
+    "descricao": "Framework PHP maduro e robusto, frequentemente usado em projetos empresariais e por grandes empresas, provendo um conjunto de componentes reutilizáveis.",
+    "data_criacao": "2005",
+    "link": "https://symfony.com/",
+    "tags": [
+      "framework php",
+      "backend",
+      "componentes",
+      "enterprise"
+    ]
+  },
+  {
+    "nome": "MariaDB",
+    "descricao": "Um fork da comunidade do MySQL, é um sistema de gerenciamento de banco de dados relacional (RDBMS) de código aberto, mantendo compatibilidade com MySQL.",
+    "data_criacao": "2009",
+    "link": "https://mariadb.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "open source"
+    ]
+  },
+  {
+    "nome": "SQLite",
+    "descricao": "Um sistema de gerenciamento de banco de dados relacional que não requer um processo de servidor, armazenando todo o banco de dados em um único arquivo de disco.",
+    "data_criacao": "2000",
+    "link": "https://www.sqlite.org/index.html",
+    "tags": [
+      "banco de dados",
+      "embarcado",
+      "sql",
+      "mobile"
+    ]
+  },
+  {
+    "nome": "Apache Cassandra",
+    "descricao": "Banco de dados NoSQL de código aberto, distribuído e colunar, projetado para lidar com grandes volumes de dados através de muitos servidores, garantindo alta disponibilidade e escalabilidade linear.",
+    "data_criacao": "2008",
+    "link": "https://cassandra.apache.org/",
+    "tags": [
+      "banco de dados nosql",
+      "distribuído",
+      "big data",
+      "colunar"
+    ]
+  },
+  {
+    "nome": "Haskell",
+    "descricao": "Linguagem de programação puramente funcional, tipada estaticamente, conhecida por seu forte sistema de tipos e excelência acadêmica, visando alta confiabilidade.",
+    "data_criacao": "1990",
+    "link": "https://www.haskell.org/",
+    "tags": [
+      "linguagem de programação",
+      "funcional",
+      "teoria",
+      "tipagem estática"
+    ]
+  },
+  {
+    "nome": "Erlang",
+    "descricao": "Linguagem de programação funcional projetada para construir sistemas distribuídos, tolerantes a falhas e de alta concorrência, historicamente usada em telecomunicações.",
+    "data_criacao": "1986",
+    "link": "https://www.erlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "concorrência",
+      "sistemas distribuídos",
+      "tolerância a falhas"
+    ]
+  },
+  {
+    "nome": "RabbitMQ",
+    "descricao": "Um popular software broker de mensagens que implementa o Advanced Message Queuing Protocol (AMQP), utilizado para comunicação assíncrona entre microserviços.",
+    "data_criacao": "2007",
+    "link": "https://www.rabbitmq.com/",
+    "tags": [
+      "broker de mensagens",
+      "microsserviços",
+      "assíncrono",
+      "fila"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Servidor de automação open source amplamente utilizado para construir, testar e implantar software de forma contínua, sendo um pilar das práticas de CI/CD.",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "ci/cd",
+      "automação",
+      "devops",
+      "pipeline"
+    ]
+  },
+  {
+    "nome": "Puppet",
+    "descricao": "Ferramenta de gerenciamento de configuração que permite definir a infraestrutura como código (IaC), garantindo que os servidores permaneçam no estado desejado.",
+    "data_criacao": "2005",
+    "link": "https://www.puppet.com/",
+    "tags": [
+      "gerenciamento de configuração",
+      "iac",
+      "devops",
+      "automação"
+    ]
+  },
+  {
+    "nome": "Ansible",
+    "descricao": "Motor de automação open source focado em ser simples e sem agente, usado para provisionamento de software, gerenciamento de configuração e implantação de aplicativos.",
+    "data_criacao": "2012",
+    "link": "https://www.ansible.com/",
+    "tags": [
+      "automação",
+      "gerenciamento de configuração",
+      "devops",
+      "iac"
+    ]
+  },
+  {
+    "nome": "Chef",
+    "descricao": "Plataforma de automação de infraestrutura que utiliza 'receitas' para definir como a infraestrutura deve ser configurada, mantida e implantada.",
+    "data_criacao": "2009",
+    "link": "https://www.chef.io/",
+    "tags": [
+      "gerenciamento de configuração",
+      "automação",
+      "devops",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Vagrant",
+    "descricao": "Ferramenta para construção e gerenciamento de ambientes de desenvolvimento portáteis e replicáveis, geralmente baseados em máquinas virtuais.",
+    "data_criacao": "2010",
+    "link": "https://www.vagrantup.com/",
+    "tags": [
+      "virtualização",
+      "desenvolvimento",
+      "devops",
+      "máquinas virtuais"
+    ]
+  },
+  {
+    "nome": "OAuth 2.0",
+    "descricao": "Protocolo de autorização que permite que aplicações de terceiros obtenham acesso limitado a contas de usuário em um serviço HTTP, sem que o usuário precise compartilhar suas credenciais.",
+    "data_criacao": "2012",
+    "link": "https://oauth.net/2/",
+    "tags": [
+      "protocolo de segurança",
+      "autorização",
+      "api",
+      "backend"
+    ]
+  },
+  {
+    "nome": "OpenID Connect (OIDC)",
+    "descricao": "Uma camada de identidade sobre o protocolo OAuth 2.0, permitindo que clientes verifiquem a identidade do usuário final com base na autenticação realizada por um Authorization Server.",
+    "data_criacao": "2014",
+    "link": "https://openid.net/connect/",
+    "tags": [
+      "protocolo de identidade",
+      "autenticação",
+      "segurança",
+      "oauth 2.0"
+    ]
+  },
+  {
+    "nome": "Kubeflow",
+    "descricao": "Plataforma de Machine Learning (ML) dedicada a tornar as implantações de fluxos de trabalho de ML simples, portáteis e escaláveis em Kubernetes.",
+    "data_criacao": "2018",
+    "link": "https://www.kubeflow.org/",
+    "tags": [
+      "machine learning",
+      "mlops",
+      "kubernetes",
+      "ciência de dados"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Um SDK de UI de código aberto do Google para criar aplicativos nativamente compilados para celular, web e desktop a partir de um único código-fonte usando a linguagem Dart.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "ui toolkit",
+      "mobile",
+      "multiplataforma",
+      "dart"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Linguagem de programação otimizada para cliente, desenvolvida pelo Google, usada para construir aplicativos móveis, web, desktop e servidor, sendo o coração do Flutter.",
+    "data_criacao": "2011",
+    "link": "https://dart.dev/",
+    "tags": [
+      "linguagem de programação",
+      "flutter",
+      "google",
+      "compilada"
+    ]
+  },
+  {
+    "nome": "Pulumi",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite definir e gerenciar a infraestrutura de nuvem usando linguagens de programação reais (como Python, C#, etc.) em vez de YAML ou DSLs.",
+    "data_criacao": "2017",
+    "link": "https://www.pulumi.com/",
+    "tags": [
+      "infraestrutura como código",
+      "devops",
+      "multi-cloud",
+      "automação"
+    ]
+  },
+  {
+    "nome": "Apache Flink",
+    "descricao": "Framework e motor de processamento distribuído para computação de fluxo de dados em tempo real e em lote, conhecido por sua baixa latência e tolerância a falhas.",
+    "data_criacao": "2010",
+    "link": "https://flink.apache.org/",
+    "tags": [
+      "big data",
+      "stream processing",
+      "tempo real",
+      "apache"
+    ]
+  },
+  {
+    "nome": "Apache ZooKeeper",
+    "descricao": "Serviço centralizado para manter informações de configuração, nomeação, fornecer sincronização distribuída e serviços de grupo para grandes sistemas distribuídos.",
+    "data_criacao": "2007",
+    "link": "https://zookeeper.apache.org/",
+    "tags": [
+      "sistemas distribuídos",
+      "coordenação",
+      "configuração",
+      "apache"
+    ]
+  }
+]
